@@ -1,0 +1,10 @@
+X11110000
+Aby drzewo było kopcem, musi mieć następującą właściwość:
+Każdy węzeł ma wartość ≤ wartości swoich dzieci (dla kopca minimalnego). 
+Drzewo nie musi być zupełne.
+Korzeń zawiera najmniejszą wartość (dla kopca minimalnego). 
+Wszystkie poziomy są wypełnione od lewej do prawej. 
+Każdy węzeł ma wartość ≥ wartości swoich dzieci (dla kopca minimalnego). 
+Drzewo jest zupełne.
+Korzeń zawiera największą wartość (dla kopca minimalnego). 
+Poziomy są wypełniane od prawej do lewej. 

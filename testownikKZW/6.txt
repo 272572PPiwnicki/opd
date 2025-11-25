@@ -1,0 +1,10 @@
+X11101000
+Co jest prawdą o algorytmie QNEH?
+Jest to modyfikacja algorytmu NEH 
+Zawsze znajduje rozwiązanie w czasie wielomianowym 
+Może być stosowany dla problemów z wieloma maszynami 
+Dodaje procedurę lokalnego przeszukiwania 
+Skupia się na minimalizacji sumarycznego czasu przestoju 
+Wykorzystuje losowe uszeregowanie jako punkt startowy 
+Nie bierze pod uwagę czasów setupu 
+Jest mniej efektywny niż algorytm NEH 

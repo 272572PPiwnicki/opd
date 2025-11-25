@@ -1,0 +1,10 @@
+X11100000
+Jakie właściwości ma ścieżka krytyczna w algorytmie Carliera?
+Jest to najdłuższa ścieżka w grafie
+Zawiera zadania krytyczne
+Wyznacza minimalny czas zakończenia wszystkich zadań
+Może składać się z kilku bloków
+Jest zawsze jednoznacznie wyznaczona
+Zawiera wszystkie zadania w harmonogramie
+Zawiera zadanie z maksymalnym czasem trwania
+Zawiera zadanie z minimalnym czasem trwania

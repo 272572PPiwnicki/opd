@@ -1,0 +1,10 @@
+X11110000
+W algorytmie symulowanego wyżarzania, wzór na prawdopodobieństwo akceptacji gorszego rozwiązania:
+jest funkcją różnicy wartości między obecnym a nowym rozwiązaniem oraz temperatury 
+często przyjmuje postać P=e^((f(x)-f^' (x))/T), gdzie f(x) to wartość funkcji celu dla obecnego rozwiązania, f’(x) to wartość funkcji celu dla nowego rozwiązania, a T to temperatura 
+maleje wraz ze spadkiem temperatury, co zmniejsza szansę na akceptację gorszych rozwiązań 
+zapewnia, że w początkowych fazach algorytmu, gdy temperatura jest wysoka, istnieje większa szansa na akceptację gorszych rozwiązań 
+przyjmuje postał P=e^T 
+przyjmuje postać stałej wartości, niezależnie od temperatury 
+jest niezależne od obecnego rozwiązania i różnicy wartości między rozwiązaniami 
+zapewnia, że gorsze rozwiązania nigdy nie są akceptowane, bez względu na temperaturę 

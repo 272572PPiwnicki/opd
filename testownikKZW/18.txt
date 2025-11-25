@@ -1,0 +1,10 @@
+X11110000
+Algorytm NEH jest używany głównie do:
+Optymalizacji harmonogramowania zadań 
+Minimalizacji czasu zakończenia zadań 
+Minimalizacji czasu przetwarzania zadań 
+Harmonogramowania problemów RPQ 
+Zarządzania relacjami z klientami 
+Analizy kosztów operacyjnych 
+Planowania produkcji w systemach ERP 
+Tworzenia strategii marketingowych 

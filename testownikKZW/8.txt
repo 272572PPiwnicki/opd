@@ -1,0 +1,10 @@
+X11110000
+Jakie są cechy algorytmu INSA dla problemu J||Cmax?
+Stosuje podejście oparte na kryterium Cmax 
+Może być stosowany w różnych warunkach przemysłowych 
+Jest algorytmem aproksymacyjnym 
+Wykorzystuje podejście iteracyjne 
+Nie wymaga znajomości kolejności zadań 
+Nie można go zastosować do problemów z wieloma maszynami 
+Skupia się wyłącznie na czasach trwania zadań 
+Zawsze znajduje rozwiązanie optymalne 

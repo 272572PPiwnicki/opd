@@ -1,0 +1,10 @@
+X11110000
+Które zdania są prawdziwe dla metody CPM?
+LF poprzednich zadań są wybierane na podstawie najwcześniejszych LS następników 
+Obliczenia wykonywane są w dwóch fazach 
+Obliczenia ES i EF oblicza sie w fazie obliczeń "w przód" 
+Pozwala na wyznaczenie operacji krytycznych, których każde nawet minimalne opóźnienie spowoduje opóźnienie projektu 
+Wymagana jest znajomość optymistycznego, pesymistycznego i najbardziej prawdopodobnego czasu wykonania zadania 
+Luz operacji można obliczyć m. in. poprzez różnicę LF-LS 
+Pozwala wyznaczyć prawdopodobieństwo terminowego zakończenia projektu 
+ES kolejnych zadań są wybierane na podstawie najwcześniejszych EF poprzedników 

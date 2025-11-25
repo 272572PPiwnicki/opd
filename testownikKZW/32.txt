@@ -1,0 +1,10 @@
+X11110000
+Które stwierdzenia dotyczące problemu 1|rj,qj|Cmax są prawdziwe?
+Jednym z parametrów w problemie 1|rj,qj|Cmax jest czas stygnięcia 
+Problem 1|rj,qj|Cmax jest jednomaszynowym problemem szeregowania zadań 
+Jednym z algorytmów wykorzystywanych do rozwiązania tego problemu jest algorytm Schrage 
+Czas dostarczenia wpływa na długość uszeregowania 
+Algorytm Brute Force nie nadaje się do rozwiązania tego problemu 
+Problem 1|rj,qj|Cmax zezwala na jednoczesne przetwarzanie wielu zadań na maszynie 
+Pojedyncze zadanie w tym problemie opisane jest tylko dwoma parametrami: czasem dostarczenia i czasem stygnięcia 
+Rozwiązaniem tego problemu jest znalezienie uszeregowania o minimalnej sumie kar 

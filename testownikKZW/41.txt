@@ -1,0 +1,9 @@
+X1110000
+Algorytm NEH
+stworzony został dla permutacyjnego problemu przepływowego
+można go zaprogramować z złożonością obliczeniową O(n*n*n)
+jest algorytmem przybliżonym
+stworzony został dla nie permutacyjnego problemu przepływowego
+jest algorytmem aproksymacyjnym
+Jest algorytmem popraw
+można go zaprogramować z złożonością obliczeniową O(n*log(n)*n)

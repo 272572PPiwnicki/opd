@@ -1,0 +1,10 @@
+X11110000
+Które z poniższych elementów są częścią systemu MRP IIo według APICS?
+SOP – Sales and Operation Planning.
+DEM – Demand Management.
+BOM – Bill of Material Subsystem.
+MPS – Master Production Scheduling.
+HRM – Human Resource Management. 
+SCM – Supply Chain Management.
+CRM – Customer Relationship Management.
+TQM – Total Quality Management.

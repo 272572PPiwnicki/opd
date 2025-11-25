@@ -1,0 +1,10 @@
+X11110000
+Które z poniższych są wykorzystywane w algorytmie symulowanego wyżarzania
+Temperatura 
+Współczynnik chłodzenia 
+Schemat chłodzenia 
+Współczynnik stałej boltzmana 
+Lista zabronień 
+Populacja 
+Strategia przeszukiwania 
+Tabela feromonów 

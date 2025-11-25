@@ -1,0 +1,10 @@
+X11100000
+Co jest prawdą na temat dynamicznego programowania?
+Wykorzystuje tablicę do przechowywania wyników podproblemów
+Rozwiązuje problemy przez rozkładanie na mniejsze podproblemy
+Jest niewydajny dla problemów z dużą liczbą stanów
+Podproblemy są rozwiązywane niezależnie od siebie
+Zawsze wymaga eksponencjalnego czasu obliczeniowego
+Nie wymaga przechowywania historii obliczeń
+Może być stosowany tylko dla problemów liniowych
+Stosuje technikę dziel i rządź

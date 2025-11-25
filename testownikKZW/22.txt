@@ -1,0 +1,10 @@
+X11110000
+Które stwierdzenia o problemie WITI są prawdziwe?
+Polega na minimalizacji sumy opóźnień zadań z uwzględnieniem ich wag 
+Każde zadanie ma przypisaną wagę oraz termin wykonania 
+Jest klasyfikowany jako problem NP-trudny 
+Opóźnienie zadania jest obliczane jako różnica między jego rzeczywistym czasem ukończenia a jego terminem wykonania, jeśli zadanie jest ukończone po terminie 
+Polega na maksymalizacji liczby zadań wykonanych przed terminem 
+Każde zadanie ma taką samą wagę, a jedynym kryterium jest minimalizacja opóźnień 
+Można łatwo rozwiązać za pomocą algorytmu zachłannego, który zawsze daje optymalne rozwiązanie 
+Każde zadanie ma ten sam termin wykonania, a różnice w opóźnieniach wynikają tylko z różnic w czasie ich realizacji 

@@ -1,0 +1,9 @@
+X1110000
+Algorytm Cariera
+dedykowany jest problemowi l |r,q| Cmax
+jest algorytmem opartym na metodzie podziału i ograniczeń
+jest algorytmem dokładnym
+jest algorytmem opartym na programowaniu dynamicznym
+jest algorytmem przybliżonym
+szereguje operacje na wielu maszynach
+dedykowany jest problemowi l || WiTi

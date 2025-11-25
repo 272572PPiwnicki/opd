@@ -1,0 +1,10 @@
+X11110000
+Które stwierdzenia dotyczące algorytmu Carliera są prawdziwe?
+Jest to algorytm dla problemu RPQ 
+Używa techniki podziału i ograniczeń 
+Jest przykładem algorytmu aproksymacyjnego 
+Opiera się na relaksacji problemu 
+Jest specyficzny dla problemów z jedną maszyną 
+Nie wykorzystuje dolnych ograniczeń w procesie optymalizacji 
+Nie można go stosować do problemów z wieloma maszynami 
+Zawsze znajduje rozwiązanie w czasie wielomianowym 

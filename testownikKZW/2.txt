@@ -1,0 +1,10 @@
+X11110000
+Które cechy charakteryzują algorytm symulowanego wyżarzania?
+Podejmuje decyzje na podstawie temperatury systemu
+Stosuje funkcję chłodzenia w procesie optymalizacji
+Opiera się na probabilistycznym podejmowaniu decyzji
+Jest efektywny w unikaniu lokalnych minimów
+Zawsze znajduje rozwiązanie optymalne
+Używa wyłącznie lokalnych informacji do poprawy rozwiązania
+Nie pozwala na akceptowanie gorszych rozwiązań
+Nie wymaga określenia parametrów startowych

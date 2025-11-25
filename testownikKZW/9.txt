@@ -1,0 +1,10 @@
+X11100010
+Co jest prawdą na temat problemu szeregowania zadań na wielu maszynach?
+Może obejmować przestoje i ograniczenia maszyn 
+Może wykorzystać algorytmy heurystyczne do znajdowania rozwiązań 
+Celem jest zminimalizowanie całkowitego czasu trwania 
+Nie wymaga znajomości wcześniejszej kolejności zadań 
+Każde zadanie musi być wykonane na wszystkich maszynach 
+Zawsze jest rozwiązywany przy użyciu algorytmów deterministycznych 
+Algorytmy zachłanne są niewydajne w tym kontekście 
+Wymaga unikalnych rozwiązań dla każdej konfiguracji maszyny 

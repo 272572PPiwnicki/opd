@@ -1,0 +1,10 @@
+X11110000
+Zaznacz cechy dobrych systemów eksperckich:
+Duża baza wiedzy 
+Możliwość modyfikacji sposobu wykonywania działań 
+Możliwość wyjaśnienia swojego działania i procesów decyzyjnych 
+Gorsze od algorytmów numerycznych w przypadku problemów opartych na matematyce 
+Może rozwiązać każdy problem 
+Wyspecjalizowane pod jedno, ściśle określone zadanie, bez możliwości jego rozszerzenia 
+Niska cena kosztów opracowania i wdrożenia 
+Mała ilość reguł 

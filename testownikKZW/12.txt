@@ -1,0 +1,10 @@
+X11110000
+Co jest prawdą na temat metaheurystyk?
+Nie są deterministyczne 
+Mogą dać optymalne rozwiązanie 
+Zazwyczaj dają rozwiązanie zadowalające 
+Algorytm Tabu Search jest metaheurystyką 
+Nigdy nie dają optymalnego rozwiązania 
+Są deterministyczne 
+Algorytm rpq jest metaheurystyką 
+Dają zawsze optymalne rozwiązanie 

@@ -1,0 +1,10 @@
+X11110000
+W algorytmie symulowanego wyżarzania, wraz z biegiem czasu temperatura początkowa:
+Maleje, co zwiększa szansę na znalezienie optymalnego rozwiązania 
+Jest kontrolowana przez funkcję chłodzenia, aby stopniowo zmniejszać losowość 
+Maleje, co powoduje spadek prawdopodobieństwa akceptacji niepoprawnych rozwiązań 
+Zmniejsza się zgodnie z określonym wcześniej współczynnikiem 
+Rośnie, ale nie ma to wpływu na dalszą pracę algorytmu 
+Maleje, ale nie ma to wpływu na poszukiwanie rozwiązania optymalnego 
+Rośnie, co powoduje spadek prawdopodobieństwa akceptacji niepoprawnych rozwiązań 
+Pozostaje stała przez cały czas trwania algorytmu 

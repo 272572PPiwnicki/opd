@@ -1,0 +1,10 @@
+X11100010
+Które stwierdzenia dotyczące algorytmu Schrage są prawdziwe?
+Jest algorytmem dla problemu szeregowania zadań 
+Jest algorytmem deterministycznym 
+Wykorzystuje kolejki priorytetowe 
+Może być użyty do problemów z wieloma maszynami 
+Zawsze znajduje rozwiązanie optymalne 
+Nie może być stosowany w problemach z przestojami 
+Nie uwzględnia priorytetów zadań 
+Skupia się na minimalizacji maksymalnego opóźnienia 

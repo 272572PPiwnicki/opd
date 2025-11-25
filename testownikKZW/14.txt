@@ -1,0 +1,9 @@
+X11110000
+Co jest prawdą dla systemu eksperckiego?
+Jest to system zawierający wiedzę ekspertów w danej dziedzinie 
+Wykorzystywany do analizy ryzyka 
+Jest to system symulujący proces rozumowania człowieka 
+Wykorzystywany do analizy i interpretacji danych  
+Wymaga pełnych danych, nie obarczonych błędami, do poprawnego działania 
+Jest to system używany do zarządzania zasobami ludzkimi  
+Jest to system wykorzystujący prosty algorytm do rozwiązywania problemów logicznych  

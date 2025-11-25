@@ -1,0 +1,10 @@
+X11110000
+Zaznacz potrzebne elementy składowe niezbędne do rozwiązania problemu WITI:
+Zbiór zadań do wykonania 
+Czasy rozpoczęcia i zakończenia zadań 
+Terminy wykonania zadań 
+Funkcja celu 
+Średni czas oczekiwania zadań 
+Liczba maszyn 
+Ścieżki krytyczne w grafie 
+Minimalizacja maksymalnego czasu realizacji 

@@ -1,0 +1,10 @@
+X11100000
+W kontekście systemów komputerowych w planowaniu produkcji, który z poniższych systemów odpowiada za optymalizację harmonogramów produkcyjnych, zarządzanie zasobami oraz poprawę efektywności produkcji?
+ERP (Enterprise Resource Planning)
+MRP (Material Requirements Planning)
+APS (Advanced Planning and Scheduling)
+SCM (Supply Chain Management)
+CRM (Customer Relationship Management)
+PLM (Product Lifecycle Management)
+BI (Business Intelligence)
+EDI (Electronic Data Interchange)

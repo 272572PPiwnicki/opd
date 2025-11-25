@@ -1,0 +1,10 @@
+X11110000
+Które zdania są prawdziwe dla metody PERT?
+Wymagana jest znalezienie ścieżki krytycznej 
+Pozwala wyznaczyć prawdopodobieństwo terminowego zakończenia projektu 
+Wymagana jest znajomość optymistycznego, pesymistycznego i najbardziej prawdopodobnego czasu wykonania zadania 
+Skrót PERT pochodzi od angielskiego Program Evaluation and Review Technique 
+Nie pozwala na wyznaczenie czasu trwania projektu z zadanym prawdopodobieństwem 
+Wartość oczekiwana czasu projektu to suma czasów ścieżki krytycznej i wszystkich luzów 
+Wariancja czasu projektu nie jest wymagana w celu wyznaczenia prawdopodobieństwa zakończenia projektu 
+Do każdej operacji należy wyliczyć czas oczekiwany i entropię 

@@ -1,0 +1,10 @@
+X11110000
+Które z podanych stwierdzeń dotyczących metody ruletkowej w algorytmach genetycznych są poprawne?
+Metoda ruletkowa polega na losowym wyborze osobników proporcjonalnie do wartości ich funkcji dopasowania. 
+Osobniki z wyższymi wartościami funkcji dopasowania mają większe szanse na bycie wybranymi. 
+Nazwa metody pochodzi od wizualnego przedstawienia koła ruletki podzielonego na sektory. 
+Metoda ruletkowa pomaga zachować różnorodność populacji. 
+Każdy osobnik ma równe szanse na bycie wybranym, niezależnie od wartości funkcji dopasowania. 
+Metoda ruletkowa zawsze wybiera tylko najlepsze osobniki. 
+Metoda ruletkowa jest deterministyczna, bez elementu losowości. 
+Metoda ruletkowa to inna nazwa dla selekcji turniejowej. 

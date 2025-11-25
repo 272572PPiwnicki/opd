@@ -1,0 +1,10 @@
+X11110000
+Zaznacz zdania prawdziwe o systemie ERP:
+System zarządzania przedsiębiorstwem 
+ERP to jednolite i zintegrowane systemy  
+ERP pozwala na analizę finansów w przedsiębiorstwie  
+System ERP, tak samo jak MRP, zarządza produkcją  
+Każdy moduł ma własną bazę danych  
+Każdy moduł obejmuje wiele obszarów roboczych  
+Służy wyłącznie do zarządzania finansami  
+Jednym z zadań ERP jest proponowanie rozwiązań problemów z finansami w przedsiębiorstwie 

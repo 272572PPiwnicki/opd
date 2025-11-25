@@ -1,0 +1,10 @@
+X11110000
+Które stwierdzenia dotyczące algorytmu symulowanego wyżarzania są prawdziwe?
+Umożliwia uniknięcie lokalnych minimów 
+Może być stosowany do różnych problemów optymalizacyjnych 
+Zależy od dobrze zaprojektowanej funkcji chłodzenia 
+Wykorzystuje probabilistyczne podejście do akceptacji ruchów 
+Zależy od stałej temperatury przez cały proces 
+Zawsze kończy się na globalnym minimum 
+Nie pozwala na pogorszenie rozwiązania 
+Nie jest wrażliwy na wybór parametrów początkowych 

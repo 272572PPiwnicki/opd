@@ -1,0 +1,10 @@
+X11110000
+Wskaż prawdziwe stwierdzenia odnośnie problemu J||Cmax (Job shop):
+Każde zadanie może składać się z innej liczby operacji 
+Każde zadanie może mieć inną marszrutę technologiczną 
+Zadanie może wielokrotnie odwiedzać tę samą maszynę 
+Liczba operacji w zadaniu może być większa niż liczba maszyn 
+Każde zadanie musi składać się z dokładnie jednej operacji 
+Każde zadanie musi przechodzić przez wszystkie maszyny dostępne w systemie 
+Zadania muszą być realizowane w dokładnie takiej samej kolejności na wszystkich maszynach 
+Wszystkie operacje w zadaniu muszą być wykonywane jednocześnie na różnych maszynach 

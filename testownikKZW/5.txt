@@ -1,0 +1,11 @@
+X111100000
+Co jest prawdą na temat algorytmu NEH?
+Bazuje na metodzie wstawień
+Jest to algorytm heurystyczny 
+Opiera się na kolejności malejącej według czasu trwania 
+Nie jest oparty na przeszukiwaniu lokalnym 
+Używa losowości w wyborze kolejności zadań 
+Gwarantuje znalezienie globalnego optimum 
+Może być stosowany tylko w problemach z jedną maszyną 
+Nie pozwala na modyfikacje kolejności zadań 
+Jest specyficzny dla problemu szeregowania zadań 

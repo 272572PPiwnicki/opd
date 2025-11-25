@@ -1,0 +1,10 @@
+X11110000
+Które z tych kroków wykonywane są w algorytmie tabu?
+Generowanie sąsiednich rozwiązań. 
+Sprawdzenie czy warunki z tabu listy nie zostały naruszone. 
+Dodanie warunku do tabu listy. 
+Ocena sąsiednich rozwiązań. 
+Pomieszanie tabu listy. 
+Dobór współczynnika chłodzenia. 
+Zmiana temperatury. 
+Ustalenie temperatury końcowej. 

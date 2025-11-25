@@ -1,0 +1,10 @@
+X11110000
+Do rozwiązywania jakich problemów służą algorytmy metaheurystyczne (np. Symulowane wyżarzanie)?
+o złożoności liniowej 
+o złożoności kwadratowej 
+o złożoności wielomianowej 
+NP-trudnych 
+NP-niemożliwych 
+RPQ-trudnych 
+NEH-trudnych 
+WiTi-trudnych 

@@ -1,0 +1,8 @@
+X111000
+Problem 1||WiTi
+można rozwiązać programowaniem dynamicznym
+należy do klasy problemów (?)
+szereguje operacje na jednej maszynie
+szereguje operacje na wielu maszynach
+można rozwiązać algorytmem NEH
+można rozwiązać w czasie wielomianowym (?)

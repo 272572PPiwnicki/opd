@@ -1,0 +1,10 @@
+X11110000
+Które z poniższych są systemami ERP:
+Comarch 
+SAP 
+Microsoft Dynamics 365 
+Infor CloudSuite 
+Django 
+Microsoft Planner 
+WordPress 
+Siemens Teamcenter 

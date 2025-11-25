@@ -1,0 +1,10 @@
+X11110000
+Które z poniższych ograniczeń ze strony producenta zalicza się do ograniczeń silnych, z teorii ograniczeń (TOC)?
+Ograniczenia technologiczne 
+Ograniczenia kolejnościowe 
+Ograniczenia terminowe 
+Ograniczenia kontekstowe 
+Ograniczenia równomiernego wykorzystania zasobów 
+Utrzymanie pewnej wielkości zapasu określonych wyrobów 
+Ograniczenia cenowe 
+Preferowanie produkcji pewnych wyrobów na określonych maszynach 

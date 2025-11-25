@@ -1,0 +1,10 @@
+X11100001
+Które z poniższych stwierdzeń dotyczących algorytmu Tabu Search są prawdziwe?
+Może być zastosowany do problemów ciągłych i dyskretnych 
+Wykorzystuje listę tabu do unikania cykli
+Stosuje lokalne poszukiwanie rozwiązania
+Może być stosowany tylko w problemach dyskretnych
+Nie pozwala na tymczasowe pogorszenie rozwiązania
+Zawsze gwarantuje znalezienie globalnego optimum
+Jest mniej efektywny niż algorytm zachłanny
+Opiera się na deterministycznym wyborze ruchów

@@ -1,0 +1,10 @@
+X11110000
+Które z podanych stwierdzeń dotyczących funkcji dopasowania w algorytmach genetycznych są poprawne?
+Funkcja dopasowania służy do oceny, jak dobre jest dane rozwiązanie w kontekście rozważanego problemu. 
+Wartości funkcji dopasowania są wykorzystywane do wyboru najlepszych osobników, które przejdą do kolejnych etapów ewolucji. 
+Algorytm genetyczny dąży do maksymalizacji lub minimalizacji wartości funkcji dopasowania, w zależności od specyfiki problemu. 
+Funkcja dopasowania powinna być wystarczająco prosta, aby mogła być szybko obliczana, ale jednocześnie na tyle złożona, aby dokładnie odzwierciedlała cel optymalizacji. 
+Funkcja dopasowania powinna zawsze zwracać stałą wartość dla wszystkich rozwiązań. 
+Funkcja dopasowania może zwracać losowe wartości dla różnych rozwiązań. 
+Funkcja dopasowania jest niezależna od specyfiki problemu, dla którego jest używana. 
+Funkcja dopasowania nie jest używana podczas procesu selekcji osobników. 

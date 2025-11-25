@@ -1,0 +1,8 @@
+X001110
+Problem 1|r,q|Cmax
+można rozwiązać dokładnie algorytmem Schrage
+dotyczy szeregowania maszyn
+minimalizuje największy moment wykonania zadania (łącznie z jego stygnięciem)
+stygnięcia różnych operacji, odbywają się równocześnie
+dostarczenia różnych operacji odbywają się równocześnie
+dotyczy szeregowania operacji, operacje na wielu maszynach

@@ -1,0 +1,7 @@
+X11100
+Symulowane wyżarzanie
+Parametry temperatury jest bezwymiarowy
+jest algorytmem przybliżeniowym
+jest algorytmem popraw
+nigdy nie rośnie
+jest algorytmem dokładnym

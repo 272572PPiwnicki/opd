@@ -1,0 +1,10 @@
+X11110000
+Które z podanych algorytmów należą do algorytmów metaheurystycznych?
+Algorytm genetyczny 
+Optymalizacja rojem cząstek 
+Algorytm mrówkowy 
+Symulowane wyżarzanie 
+Quicksort 
+Algorytm Djikstry 
+Algorytm Newtona-Raphsona 
+Binary search 

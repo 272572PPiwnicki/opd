@@ -1,0 +1,10 @@
+X11110000
+Algorytm Carliera jest stosowany do rozwiązywania problemów:
+Optymalizacji harmonogramowania zadań 
+Minimalizacji czasu realizacji zadań 
+Minimalizacji czasu zakończenia zadań 
+Harmonogramowania problemów RPQ 
+Minimalizacji kosztów w zarządzaniu zapasami 
+Tworzenia strategii marketingowych 
+Analizy danych w systemach ERP 
+Zarządzania projektami 

@@ -1,0 +1,10 @@
+X11110000
+W algorytmie symulowanego wyżarzania funkcja chłodzenia:
+Może przyjmować różne postaci (np. geometryczne, liniowa) 
+Odpowiada za stopniowe zmniejszanie temperatury 
+Wpływa na dynamikę poszukiwanego rozwiązania 
+Wpływa na zmniejszenie prawdopodobieństwa akceptacji gorszych rozwiązań 
+Odpowiada za utrzymanie stałej temperatury podczas poszukiwania rozwiązania 
+Zwiększa prawdopodobieństwo akceptacji dobrych rozwiązań 
+Zmniejsza temperaturę, dzięki czemu gorsze rozwiązania są częściej akceptowane 
+Natychmiastowo eliminuje możliwość akceptacji gorszych rozwiązań 
